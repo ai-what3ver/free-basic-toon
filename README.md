@@ -8,6 +8,8 @@
 
 **ลองเล่นได้เลย ไม่ต้องโหลด:** https://ai-what3ver.github.io/free-basic-toon/
 
+### [⬇ โหลดไฟล์ทั้งหมด (ZIP)](https://github.com/ai-what3ver/free-basic-toon/releases/latest/download/free-basic-toon.zip)
+
 ## นี่คืออะไร
 ฉากการ์ตูน 3D ที่วาดสดในเว็บเบราว์เซอร์ วาฬกระโดดขึ้นจากทะเลแล้ววนไปเรื่อยๆ ไม่ใช่วิดีโอและไม่ใช่ภาพที่ AI สร้าง ทุกอย่างในฉากปั้นและขยับด้วยโค้ด จึงเปลี่ยนสี รูปร่าง คลื่น และแสงได้หมด
 
@@ -37,7 +39,7 @@
 - **การบันทึกเป็นวิดีโอ**
 
 ## เอาไฟล์ไปใช้
-กดปุ่มเขียว **Code** แล้วเลือก **Download ZIP** แตกไฟล์ แล้วเปิด `index.html` ใน Chrome ต้องต่อเน็ต เพราะโหลด three.js จากเว็บ
+[โหลด ZIP](https://github.com/ai-what3ver/free-basic-toon/releases/latest/download/free-basic-toon.zip) แตกไฟล์ แล้วเปิด `index.html` ใน Chrome ต้องต่อเน็ต เพราะโหลด three.js จากเว็บ
 
 | ไฟล์ | คืออะไร |
 |---|---|
